@@ -44,17 +44,17 @@ Produce a JSON object with these fields:
   ## Summary
   <1-3 sentence summary of the change>
 
-  ## Changes
+  ## Files affected
+  <bullet list of files modified/added/deleted>
+
+  ## Behavior change
   <bullet list of what changed and why>
 
-  ## Evidence
-  <bullet list of specific review findings that support this PR>
-
-  ## Risk Assessment
-  <risk level and potential impact>
-
-  ## Testing
+  ## Test plan
   <how to test this change>
+
+  ## Risk level
+  <risk level and potential impact>
 
   ## Labels
   <comma-separated list>
